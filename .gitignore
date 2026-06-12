@@ -1,0 +1,31 @@
+# Secrets / local credentials
+.env
+*.env
+cloudflare.env
+client_secret*.json
+oauth-token.json
+oauth-user-token.json
+*_token.json
+*_credentials.json
+secrets/
+
+# Runtime state / caches / outputs
+data/
+artifacts/
+logs/
+runs/
+outputs/
+cache/
+.cache/
+tmp/
+*.log
+*.tmp
+
+# Dependencies / generated files
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
